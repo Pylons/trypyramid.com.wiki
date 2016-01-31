@@ -1,3 +1,4 @@
+```
 /
 ├── community
 │   ├── index.html
@@ -8,3 +9,4 @@
 └── resources
     ├── index.html
     └── add-ons.html
+```
