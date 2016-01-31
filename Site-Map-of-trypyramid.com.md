@@ -5,7 +5,7 @@
 │   └── powered-by-pyramid.html
 ├── media
 │   ├── index.html
-│   └── downloads.html
+│   └── artwork.html
 └── resources
     ├── index.html
     └── add-ons.html
