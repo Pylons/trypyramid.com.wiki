@@ -8,5 +8,6 @@
 │   └── artwork.html
 └── resources
     ├── index.html
-    └── add-ons.html
+    ├── add-ons.html (supported and community)
+    └── development-environments.html
 ```
