@@ -11,3 +11,5 @@
     ├── add-ons.html (supported and community)
     └── development-environments.html
 ```
+
+Merge add-ons and dev-env into extending-pyramid?
