@@ -8,8 +8,5 @@
 │   └── artwork.html
 └── resources
     ├── index.html
-    ├── add-ons.html (supported and community)
-    └── development-environments.html
+    └── extending-pyramid.html
 ```
-
-Merge add-ons and dev-env into extending-pyramid?
