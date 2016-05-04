@@ -1,1 +1,1 @@
-Welcome to the trypyramid.com wiki!
+# [See the site map](https://github.com/Pylons/trypyramid.com/wiki/Site-Map-of-trypyramid.com).
